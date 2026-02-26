@@ -1,0 +1,6 @@
+{
+  "name": "pars-gateway",
+  "description": "Keyless blockchain access via x402 USDC micropayments through Pars Cloud. No API key needed. Agents pay autonomously using an onchain wallet.",
+  "tags": ["blockchain", "web3", "x402", "gateway", "pars", "agentic"],
+  "author": "hanzo-bot"
+}
